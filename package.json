@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "jsdom": "^31.3.0",
-    "marked": "^18.4.2",
+    "marked": "^18.4.4",
     "vitest": "^5.1.2"
   }
 }
